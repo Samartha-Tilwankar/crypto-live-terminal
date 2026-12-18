@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+crypto_tape_logs/
+.DS_Store
